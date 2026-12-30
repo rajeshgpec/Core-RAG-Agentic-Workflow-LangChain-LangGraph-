@@ -1,5 +1,6 @@
 # Core-RAG-Agentic-Workflow-LangChain-LangGraph-
 Goal: By the end of Week 1, you should have a working, self-correcting RAG graph running cleanly in a Python script or notebook before touching any API code.
+```mermaid
 flowchart TD
     %% Week 1 Styling & Subgraph
     subgraph W1 ["Week 1: Core RAG & Agentic Workflow (LangChain + LangGraph)"]
