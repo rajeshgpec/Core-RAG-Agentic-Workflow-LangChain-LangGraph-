@@ -38,3 +38,23 @@ flowchart TD
     classDef w2node fill:#e8f5e9,stroke:#2e7d32,stroke-width:1.5px,color:#1b5e20;
     class D1,D2,D3,D4,D5,D6,D7 w1node;
     class D8,D9,D10,D11,D12,D13,D14 w2node;
+
+
+```mermaid
+agentic-rag-app/
+├── app/
+│   ├── main.py              # FastAPI app entry point & CORS
+│   ├── api/
+│   │   └── routes.py        # /ingest, /chat, /chat/stream, /history endpoints
+│   ├── core/
+│   │   └── config.py        # Environment variables & model settings
+│   ├── rag/
+│   │   ├── ingestion.py     # Document loading, chunking & vector indexing
+│   │   └── retriever.py     # Hybrid search & reranking logic
+│   └── graph/
+│       ├── state.py         # LangGraph TypedDict state schema
+│       ├── nodes.py         # Retrieve, Grade, Rewrite, Generate nodes
+│       └── workflow.py      # Compiled StateGraph with checkpointer
+├── data/                    # Sample PDFs / Markdown files
+├── eval/                    # Test Q&A dataset & evaluation scripts
+└── requirements.txt
